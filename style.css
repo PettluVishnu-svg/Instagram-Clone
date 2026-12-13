@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* header */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 10px;
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
+header #plus,h2,#heart{
+    cursor: pointer;
+}
+#heart{
+    padding-right: 10px;
+}
+#plus{
+    padding-left: 10px;
+}
+header h2{
+    font-family:Arial;
+    font-size: 30px;
+}
+/*main*/
+main {
+    flex: 1;
+    /* background-color: black; */
+}
+#stories{
+    display: flex;
+    overflow-x: auto;
+    padding: 10px 10px;
+    gap: 15px;
+}
+#stories {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* Older Edge */
+}
+#stories::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+.story{
+    flex-shrink: 0;
+    text-align: center;
+    cursor: pointer;
+}
+.story-ring img{
+    border-radius: 50%;
+    border: 2px solid white;
+    display: block;
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+.story-ring {
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+    border-radius: 50%;
+    padding: 4px;
+    display: inline-block;
+}
+.story p {
+    width: 80px;
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-top: 5px;
+}
+.post-header{
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.post-header img{
+    border-radius: 50%;
+    display: block;
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+.post-header p{
+    cursor: pointer;
+}
+.post-header svg{
+    margin-left:auto;
+    cursor: pointer;
+}
+.post {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+}
+.post-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+#feed {
+    width: 100%;
+    padding-bottom: 70px;
+}
+.post-action{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 10px;
+    width: calc(100%-20px);
+}
+.post-action svg{
+    width: 26px;
+    height: 26px;
+    cursor: pointer;
+}
+.save{
+    margin-left:auto;
+}
+/* footer */
+#footer {
+    position: fixed;
+    bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 95%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 10px 0;
+    background-color: white;
+
+    border: 1px solid #dbdbdb;
+    border-radius: 50px 50px 50px 50px;
+}
+#footer svg {
+    cursor: pointer;
+}
